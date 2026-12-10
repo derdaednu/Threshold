@@ -1,0 +1,12 @@
+{
+  "name": "threshold-community",
+  "version": "1.0.0",
+  "private": true,
+  "description": "THRESHOLD shared meditation community",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
